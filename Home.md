@@ -5,6 +5,7 @@ This fork has nothing to do with prusa, it's a personal fork for my use. Don't b
 
 [Dense infill under solid layer](https://github.com/supermerill/Slic3r/wiki/Dense-infill-under-solid-layer)
 
+[Extra perimeters if-needed: overhangs](https://github.com/supermerill/Slic3r/wiki/Extra-perimeters-if-needed-:-overhangs)
 
 
 -wip-
