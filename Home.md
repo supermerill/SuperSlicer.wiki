@@ -8,6 +8,7 @@ This fork has nothing to do with prusa, it's a personal fork for my use. Don't b
 [Extra perimeters if-needed: overhangs](https://github.com/supermerill/Slic3r/wiki/Extra-perimeters-if-needed-:-overhangs)
 
 [ironing / neosanding](https://github.com/supermerill/Slic3r/wiki/ironing)
+
 [thin wall improvement](https://github.com/supermerill/Slic3r/wiki/thin-wall-improvement)
 
 -wip-
