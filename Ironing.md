@@ -36,4 +36,4 @@ The previous solid layer has lay down enough plastic to fill his height.
 
 * plain : use this, the two other are not that useful.
 * triple: if some lines are visible, you can try this, it double the smoothing pass.
-* hilbert : use hilbert instead of rectilinear for first pass, if rectilinear show some problem.
+* hilbert : use hilbert instead of rectilinear for first pass, if rectilinear show some problems (lines?).
