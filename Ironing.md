@@ -1,7 +1,8 @@
 ![ironing](https://i.imgur.com/QOt4S8S.jpg)
 
-left: ironing  
-right: rectilinear
+| left| right|
+| -- | -- |
+| ironing | rectilinear |
 
 The ironing is a new top fill pattern. It combine two rectilinear path: a first coarse one at 90% flow and a second fine one with 10% flow ratio.
 
