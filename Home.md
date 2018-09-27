@@ -1,6 +1,7 @@
 Hello
 
-Here are the new feature implemented in this slic3rPE fork.
+Here are a few of the new features implemented in this slic3rPE fork.
+
 This fork has nothing to do with prusa, it's a personal fork for my use. Don't blame them if something don't work, it's my fault.
 
 [Dense infill under solid layer](https://github.com/supermerill/Slic3r/wiki/Dense-infill-under-solid-layer)
