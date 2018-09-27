@@ -1,7 +1,8 @@
 ![Overhangs](https://i.imgur.com/59BhAhH.jpg)
 
-left: normal  
-right: with this option
+| left| right|
+| -- | -- |
+| normal | with this option |
 
 85% overhang test
 
