@@ -1,7 +1,7 @@
 ![Dense infill under solid layers](https://i.imgur.com/FHCC21g.jpg)
 
-right : without  
-left: feature activated
+
+| left: feature activated | right : without |
 
 6% infill
 
