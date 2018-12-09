@@ -23,8 +23,6 @@ Another quick question about ironing: What does this mean?
 
 I don't really understand what it means by the right layer height...
 
-Also, what is the difference between the three ironing options (plain, triple, and hilbert)?
-
 A:
 
 It means that if you have a bit of under-extrusion at a top layer, it will be very visible as the process can't smooth the top layer if there are not enough plastic. Under-extrusion at top is often due to the first top solid layer dropping a bit because the sparse infill can't support it enough. Solution is to increase the over-bridge flow ratio setting.
@@ -33,8 +31,3 @@ It means that if you have a bit of under-extrusion at a top layer, it will be ve
 
 The previous solid layer has lay down enough plastic to fill his height.
 
-> what is the difference between the three ironing options (plain, triple, and hilbert)?
-
-* plain : use this, the two other are not that useful.
-* triple: if some lines are visible, you can try this, it double the smoothing pass.
-* hilbert : use hilbert instead of rectilinear for first pass, if rectilinear show some problems (lines?).
