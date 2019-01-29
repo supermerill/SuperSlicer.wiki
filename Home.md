@@ -2,14 +2,42 @@ Hello
 
 This slic3r fork is made on top of slic3rPE, but it has nothing to do with prusa, it's a personal fork for my use. Don't blame them if something don't work, it's my fault. It contains all features of slic3rPE and add some new options and bugfixes. These may be merged back into slic3rPE (and/or main slic3r) in the future, if they wanted it.
 
-Here are a description of (some of) the new features implemented in this slic3rPE fork.
+## Changelog:
+### infill:
+ * [ironing infill](https://github.com/supermerill/Slic3r/wiki/ironing)
+ * concentric + gapfill infill
+ * scattered rectilinear infill (random infill) (by @thenickdude)
+ * do not connect lines of infill
+ * [denser infill below the first solid (top) layer](https://github.com/supermerill/Slic3r/wiki/Dense-infill-under-solid-layer)
+ * ensure all solid infill extrude just the volume of plastic needed (not 99% or 101% but 100%)
+ 
+### perimeters:
+ * [extra perimeters if needed : add perimeter to not have infill over overhangs](https://github.com/supermerill/Slic3r/wiki/Extra-perimeters-if-needed-:-overhangs)
+ * option to not have perimeters on bridge area
+ * only one perimeter on top area
+ * loop the perimeters to create one big loop.
+ * new option for seam ( 'nearest', moved the old 'nearest' to 'hidden')
+ * [better thin walls (with an option for the 'min size' threshold)](https://github.com/supermerill/Slic3r/wiki/thin-wall-improvement)
 
-[Dense infill under solid layer](https://github.com/supermerill/Slic3r/wiki/Dense-infill-under-solid-layer)
+### support:
+ * can transform the first layer of the raft to a solid layer (support are printed over a 1-layer raft)
+ * split the z distance:
+ * now you can select the z-distance mode: soluble filament (no z-distance), calculate from the filament, calculate based on the layer position.
+ * bottom z-distance (part => support)
+ * top z-distance (support => part)
 
-[Extra perimeters if-needed: overhangs](https://github.com/supermerill/Slic3r/wiki/Extra-perimeters-if-needed-:-overhangs)
+### advanced & others:
+ * brim ears (print brim-ears around corners)
+ * you can now set the size of the anchor the solid layers & bridge layer are grow of.
+ * xy hole compensation (only for convex holes)
+ * export part begin /end to be compatible with cancelobject (octoprint plugin)
 
-[ironing / neosanding](https://github.com/supermerill/Slic3r/wiki/ironing)
+### filament:
+ * fans speed for top infill
 
-[thin wall improvement](https://github.com/supermerill/Slic3r/wiki/thin-wall-improvement)
-
--wip-
+### hardware:
+ * no lift for top solid infill
+ 
+### fix:
+ * gyroid & 3Dhoneycomb follow the perimeters
+ 
