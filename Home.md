@@ -21,22 +21,22 @@ This slic3r fork is made on top of slic3rPE, but it has nothing to do with prusa
 
 ### support:
  * can transform the first layer of the raft to a solid layer (support are printed over a 1-layer raft)
- * split the z distance:
- * now you can select the z-distance mode: soluble filament (no z-distance), calculate from the filament, calculate based on the layer position.
- * bottom z-distance (part => support)
- * top z-distance (support => part)
+ * split the z gap:
+ ** now you can select the z-gap mode: soluble filament (no z-distance), calculate from the filament, calculate based on the layer position.
+ ** bottom z-gap (part => support)
+ ** top z-gap (support => part)
 
 ### advanced & others:
  * brim ears (print brim-ears around corners)
  * you can now set the size of the anchor the solid layers & bridge layer are grow of.
  * xy hole compensation (only for convex holes)
- * export part begin /end to be compatible with cancelobject (octoprint plugin)
+ * export part begin /end to be compatible with cancelobject (octoprint plugin) (now merged inside slic3r and slic2rPE)
 
 ### filament:
  * fans speed for top infill
 
 ### hardware:
- * no lift for top solid infill
+ * option for "no lift for top solid infill"
  
 ### fix:
  * gyroid & 3Dhoneycomb follow the perimeters
