@@ -11,6 +11,11 @@ This change in the thin_wall postprocessing has a number of effect:
 * ensure there are no over-extrusion
 * most of these also apply for the gap fill algorithm (all but the "extends the end").
 
+## new parameter: min width (threshold).
+
+This new parameter allow you to set the minimum size of the feature slic3r is taking into account. It can be an absolute value (in mm) or a % of the nozzle size. This parameter had a value of 33%.
+If the value is below 10%%, to be able to print correctly, it will grow the size of extrusions at least to the nozzle size if they are thinner than that. It creates some overexrusion but as these are on the external edges of the part, it shouldn't have any impact, unless you want to print mmu prints. 
+
 code changes:
 
 * remove post-process of the voronoi diagram in polylines.
