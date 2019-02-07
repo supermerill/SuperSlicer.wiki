@@ -10,6 +10,7 @@ This slic3r fork is made on top of slic3rPE, but it has nothing to do with prusa
  * do not connect lines of infill
  * [denser infill below the first solid (top) layer](https://github.com/supermerill/Slic3r/wiki/Dense-infill-under-solid-layer)
  * ensure all solid infill extrude just the volume of plastic needed (not 99% or 101% but 100%)
+ * over-bridge flow compensation : allow to over-extutrude the layer over a bridge to catch the good z-height.
  
 ### perimeters:
  * [extra perimeters if needed : add perimeter to not have infill over overhangs](https://github.com/supermerill/Slic3r/wiki/Extra-perimeters-if-needed-:-overhangs)
