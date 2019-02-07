@@ -12,6 +12,7 @@ you must have the previous layer at the correct height. Solid layer over bridged
 
 For a better finish, you can also use "only 1 perimeter on top layers", it will remove the inner perimeter on top surface to let the space available for the ironing process.
 
+note: It's (imo) mandatory to have a nozzle with a flat bottom to be able to "flatten" the top surface. This function has been developed with a E3Dv6 nozzle.
 
 # Q&A:
 
