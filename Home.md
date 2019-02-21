@@ -4,7 +4,7 @@ This slic3r fork is made on top of slic3rPE, but it has nothing to do with prusa
 
 ## Changelog:
 ### infill:
- * ~gyroid infill~ (now merged inside slic3r and slic2rPE)
+ * ~gyroid infill~ (now merged inside slic3r and slic3rPE)
  * better connected lines for gyroid infill (& 3D honeycomb)
  * [ironing infill](https://github.com/supermerill/Slic3r/wiki/ironing)
  * concentric + gapfill infill
@@ -33,7 +33,7 @@ This slic3r fork is made on top of slic3rPE, but it has nothing to do with prusa
  * brim ears (print brim-ears around corners)
  * you can now set the size of the anchor the solid layers & bridge layer are grow of.
  * xy hole compensation (only for convex holes)
- * ~export part begin /end to be compatible with cancelobject (octoprint plugin)~ (now merged inside slic3r and slic2rPE)
+ * ~export part begin /end to be compatible with cancelobject (octoprint plugin)~ (now merged inside slic3r and slic3rPE)
 
 ### filament:
  * fans speed for top infill
