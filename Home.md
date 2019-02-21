@@ -4,6 +4,8 @@ This slic3r fork is made on top of slic3rPE, but it has nothing to do with prusa
 
 ## Changelog:
 ### infill:
+ * ~gyroid infill~ (now merged inside slic3r and slic2rPE)
+ * better connected lines for gyroid infill (& 3D honeycomb)
  * [ironing infill](https://github.com/supermerill/Slic3r/wiki/ironing)
  * concentric + gapfill infill
  * scattered rectilinear infill (random infill) (by @thenickdude)
