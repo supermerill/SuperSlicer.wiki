@@ -37,10 +37,11 @@ This slic3r fork is made on top of slic3rPE, but it has nothing to do with prusa
 
 ### filament:
  * fans speed for top infill
+ * max speed for wipe tower
 
 ### hardware:
  * option for "no lift for top solid infill"
- 
+ * "fan delay" to start the part cooling fan a bit earlier to take into account the time it needs to start.
+
 ### fix:
- * gyroid & 3Dhoneycomb follow the perimeters
  
