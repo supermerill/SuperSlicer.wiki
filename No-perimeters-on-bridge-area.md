@@ -9,7 +9,7 @@ Pro (+): simple and effective.
 Con (-): some bridges aren't anchored on the both sides.  
 ![no peri](https://i.imgur.com/JSbQCcx.jpg)
 
-* Fill the voids with bridges: relocate the perimeter and extends the bridge area to fill the empty space. It will create an "hymen" that the user have to remove manually.  
+* Fill the voids with bridges: relocate the perimeter and extends the bridge area to fill the empty space. It will create an "hymen" that the user have to remove manually. Note that you can do that manually by creating a new cylinder at this position (right-clic on your part -> add part -> cylinder, in the right area unlock scales and change the X&Y size ; push enter and then move it into your hole ; change his z size to your layer height and enter the Z position).  
 Pro (+): best counter-bore effect.   
 Con (-): counter-bore cones with steep angle will destroy your piece from over-extrusion (even more than normal).  
 ![hymen](https://i.imgur.com/CfzYjbc.jpg)
