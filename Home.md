@@ -16,7 +16,7 @@ This slic3r fork is made on top of slic3rPE, but it has nothing to do with prusa
  
 ### perimeters:
  * [extra perimeters if needed : add perimeter to not have infill over overhangs](https://github.com/supermerill/Slic3r/wiki/Extra-perimeters-if-needed-:-overhangs)
- * option to not have perimeters on bridge area
+ * [option to not have perimeters on bridge area](https://github.com/supermerill/Slic3r/wiki/No-perimeters-on-bridge-area), to be able to print counter-bore holes.
  * only one perimeter on top area
  * loop the perimeters to create one big loop.
  * new option for seam ( 'nearest', moved the old 'nearest' to 'hidden')
