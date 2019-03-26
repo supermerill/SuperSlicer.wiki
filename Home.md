@@ -41,6 +41,7 @@ This slic3r fork is made on top of slic3rPE, but it has nothing to do with prusa
 ### filament:
  * fans speed for top infill
  * max speed for wipe tower
+ * auto-sized wipe tower based on filament pigment.
 
 ### hardware:
  * option for "no lift for top solid infill"
