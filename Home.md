@@ -7,7 +7,8 @@ This slic3r fork is made on top of slic3rPE, but it has nothing to do with prusa
  * ~gyroid infill~ (now merged inside ![#e6e600](https://placehold.it/15/e6e600/000000?text=+)slic3r and ![#ff8c00](https://placehold.it/15/ff8c00/000000?text=+)slic3rPE)
  * better connected lines for gyroid infill (& 3D honeycomb)
  * [ironing infill](https://github.com/supermerill/Slic3r/wiki/ironing)
- * concentric + gapfill infill
+ * concentric + gapfill infill (don't leave empty space)
+ * rectilinear + gapfill infill (better coverage where there are small surfaces)
  * scattered rectilinear infill (random infill) (by @thenickdude)
  * do not connect lines of infill
  * [denser infill below the first solid (top) layer](https://github.com/supermerill/Slic3r/wiki/Dense-infill-under-solid-layer)
