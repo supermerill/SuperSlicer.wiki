@@ -4,7 +4,7 @@ This slic3r fork is made on top of slic3rPE, but it has nothing to do with prusa
 
 ## Changelog:
 ### infill:
- * ~gyroid infill~ (now merged inside ![#e6e600](https://placehold.it/15/e6e600/000000?text=+)slic3r and ![#ff8c00](https://placehold.it/15/ff8c00/000000?text=+)slic3rPE) (now with Yuri additions)
+ * ~gyroid infill~ (now merged inside ![#e6e600](https://placehold.it/15/e6e600/000000?text=+)slic3r and ![#ff8c00](https://placehold.it/15/ff8c00/000000?text=+)slic3rPE) (now with Yuri D'Elia additions)
  * better connected lines for gyroid infill (& 3D honeycomb)
  * [ironing infill](https://github.com/supermerill/Slic3r/wiki/ironing)
  * concentric + gapfill infill (don't leave gaps, like the perimeters)
@@ -45,6 +45,7 @@ This slic3r fork is made on top of slic3rPE, but it has nothing to do with prusa
  * fans speed for top infill
  * max speed for wipe tower
  * auto-sized wipe tower based on filament pigment.
+ * skinnydip routine from Erik Bjorgan
 
 ### hardware:
  * option for "no lift for top solid infill"
