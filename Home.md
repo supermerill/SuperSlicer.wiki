@@ -51,4 +51,4 @@ This slic3r fork is made on top of slic3rPE, but it has nothing to do with prusa
  * "fan delay" to start the part cooling fan a bit earlier to take into account the time it needs to start.
 
 ### fix:
- 
+ * too bored to list them all.
