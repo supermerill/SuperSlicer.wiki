@@ -4,7 +4,7 @@ This slic3r fork is made on top of slic3rPE, but it has nothing to do with prusa
 
 ## Changelog:
 ### infill:
- * ~gyroid infill~ (now merged inside ![#e6e600](https://placehold.it/15/e6e600/000000?text=+)slic3r and ![#ff8c00](https://placehold.it/15/ff8c00/000000?text=+)slic3rPE)
+ * ~gyroid infill~ (now merged inside ![#e6e600](https://placehold.it/15/e6e600/000000?text=+)slic3r and ![#ff8c00](https://placehold.it/15/ff8c00/000000?text=+)slic3rPE) (now with Yuri additions)
  * better connected lines for gyroid infill (& 3D honeycomb)
  * [ironing infill](https://github.com/supermerill/Slic3r/wiki/ironing)
  * concentric + gapfill infill (don't leave gaps, like the perimeters)
@@ -32,6 +32,8 @@ This slic3r fork is made on top of slic3rPE, but it has nothing to do with prusa
 
 ### advanced & others:
  * brim ears (print brim-ears around corners) ![#e6e600](https://placehold.it/15/e6e600/000000?text=+)
+ * interior brim (also in ![#e6e600](https://placehold.it/15/e6e600/000000?text=+)slic3r)
+ * brim possible if part is inside an other part "hole"
  * you can now set the size of the anchor the solid layers & bridge layer are grow of.
  * xy hole compensation (only for convex holes)
  * ~export part begin /end to be compatible with cancelobject (octoprint plugin)~ (now merged inside ![#e6e600](https://placehold.it/15/e6e600/000000?text=+)slic3r and ![#ff8c00](https://placehold.it/15/ff8c00/000000?text=+)slic3rPE)
