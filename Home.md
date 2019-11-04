@@ -40,7 +40,7 @@ note: most are new setting you can activate/deactivate
 ### advanced & others:
  * you can now set the size of the anchor the solid layers & bridge layer are grow of.
  * xy hole compensation (only for convex holes)
- * convert circular hole to polyhole (polygon selected from hole diameter & extrusion width)
+ * [convert circular hole to polyhole (polygon selected from hole diameter & extrusion width)](https://github.com/supermerill/Slic3r/wiki/Polyholes)
  * XY curve smoothing (add points to better approximate a cylinder from existing polygons, to remove the felling of triangles you can have when touching a printed cylinder)
  * ~export part begin /end to be compatible with cancelobject (octoprint plugin)~ (now merged inside ![#e6e600](https://placehold.it/15/e6e600/000000?text=+)slic3r and ![#ff8c00](https://placehold.it/15/ff8c00/000000?text=+)slic3rPE)
  * remove co-linear points (![#e6e600](https://placehold.it/15/e6e600/000000?text=+))
