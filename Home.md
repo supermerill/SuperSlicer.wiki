@@ -2,7 +2,9 @@ Hello
 
 This slic3r fork is made on top of slic3rPE, but it has nothing to do with prusa, it's a personal fork for my use. Don't blame them if something don't work, it's my fault. It contains all features of slic3rPE and add some new options and bugfixes. These may be merged back into slic3rPE (and/or main slic3r) in the future, if they wanted it and have the time to do so.
 
-## Changelog:
+note: most are new setting you can activate/deactivate
+
+## Changelog (last update 2019-11-04):
 ### infill:
  * ~gyroid infill~ (now merged inside ![#e6e600](https://placehold.it/15/e6e600/000000?text=+)slic3r and ![#ff8c00](https://placehold.it/15/ff8c00/000000?text=+)slic3rPE) (now with Yuri D'Elia additions)
  * better connected lines for gyroid infill (& 3D honeycomb)
@@ -30,15 +32,18 @@ This slic3r fork is made on top of slic3rPE, but it has nothing to do with prusa
 *  * bottom z-gap (part => support)
 *  * top z-gap (support => part)
 
-### advanced & others:
+### skirt & brim:
  * brim ears (print brim-ears around corners) ![#e6e600](https://placehold.it/15/e6e600/000000?text=+)
- * interior brim (also in ![#e6e600](https://placehold.it/15/e6e600/000000?text=+)slic3r)
- * brim possible if part is inside an other part "hole"
+ * interior brim ![#e6e600](https://placehold.it/15/e6e600/000000?text=+)
+ * brim on part/islands inside a "hole"
+
+### advanced & others:
  * you can now set the size of the anchor the solid layers & bridge layer are grow of.
  * xy hole compensation (only for convex holes)
+ * convert circular hole to polyhole (polygon selected from hole diameter & extrusion width)
+ * XY curve smoothing (add points to better approximate a cylinder from existing polygons, to remove the felling of triangles you can have when touching a printed cylinder)
  * ~export part begin /end to be compatible with cancelobject (octoprint plugin)~ (now merged inside ![#e6e600](https://placehold.it/15/e6e600/000000?text=+)slic3r and ![#ff8c00](https://placehold.it/15/ff8c00/000000?text=+)slic3rPE)
  * remove co-linear points (![#e6e600](https://placehold.it/15/e6e600/000000?text=+))
- * XY curve smoothing
  * brim & skirt are printed per object instance if "complete individual object"
 
 ### filament:
@@ -47,7 +52,7 @@ This slic3r fork is made on top of slic3rPE, but it has nothing to do with prusa
  * auto-sized wipe tower based on filament pigment.
  * skinnydip routine from Erik Bjorgan
 
-### hardware:
+### hardware/printer:
  * option for "no lift for top solid infill"
  * "fan delay" to start the part cooling fan a bit earlier to take into account the time it needs to start.
 
