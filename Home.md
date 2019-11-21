@@ -50,7 +50,7 @@ note: most are new setting you can activate/deactivate
  * fans speed for top infill
  * max speed for wipe tower
  * auto-sized wipe tower based on filament pigment.
- * skinnydip routine from Erik Bjorgan
+ * skinnydip routine from Erik Bjorgan (domesticatedviking)
 
 ### hardware/printer:
  * option for "no lift for top solid infill"
