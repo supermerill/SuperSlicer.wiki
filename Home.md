@@ -58,5 +58,5 @@ note: most are new setting you can activate/deactivate
  * option for "no lift for top solid infill"
  * "fan delay" to start the part cooling fan a bit earlier to take into account the time it needs to start.
 
-### fix / too little changes:
+### fix / too small changes:
  * too bored to list them all. Things like "this select box is a bit bigger" "this setting now can be entered with a %", etc...
