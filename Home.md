@@ -2,7 +2,7 @@ Hello
 
 This slic3r fork is made on top of slic3rPE, but it has nothing to do with prusa, it's a personal fork for my use. Don't blame them if something don't work, it's my fault. It contains all features of slic3rPE and add some new options and bugfixes. These may be merged back into slic3rPE (and/or main slic3r) in the future, if they wanted it and have the time to do so.
 
-note: most are new setting you can activate/deactivate
+note: most are new settings you can activate/deactivate
 
 ## Changelog (last update 2019-12-13):
 ### infill:
