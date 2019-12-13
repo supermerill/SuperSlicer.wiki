@@ -28,7 +28,6 @@ note: most are new setting you can activate/deactivate
 
 ### support:
  * can transform the first layer of the raft to a solid layer (support are printed over a 1-layer raft)
- * now supports doesn't push the brim away.
  * split the z gap:
 * * now you can select the z-gap mode: soluble filament (no z-distance), calculate from the filament, calculate based on the layer position.
 *  * bottom z-gap (part => support)
@@ -37,7 +36,9 @@ note: most are new setting you can activate/deactivate
 ### skirt & brim:
  * brim ears (print brim-ears around corners) ![#e6e600](https://placehold.it/15/e6e600/000000?text=+)
  * interior brim ![#e6e600](https://placehold.it/15/e6e600/000000?text=+)
- * brim on part/islands inside a "hole"
+ * brim on parts/islands inside a "hole"
+ * brim & skirt are printed per object instance if "complete individual object"
+ * now supports doesn't push the brim away.
 
 ### advanced & others:
  * you can now set the size of the anchor the solid layers & bridge layer are grow of.
@@ -45,11 +46,10 @@ note: most are new setting you can activate/deactivate
  * [convert circular hole to polyhole (polygon selected from hole diameter & extrusion width)](https://github.com/supermerill/Slic3r/wiki/Polyholes)
  * XY curve smoothing (add points to better approximate a cylinder from existing polygons, to remove the felling of triangles you can have when touching a printed cylinder)
  * ~export part begin /end to be compatible with cancelobject (octoprint plugin)~ (now merged inside ![#e6e600](https://placehold.it/15/e6e600/000000?text=+)slic3r and ![#ff8c00](https://placehold.it/15/ff8c00/000000?text=+)slic3rPE)
- * remove co-linear points (![#e6e600](https://placehold.it/15/e6e600/000000?text=+))
- * brim & skirt are printed per object instance if "complete individual object"
+ * remove co-linear points (![#e6e600](https://placehold.it/15/e6e600/000000?text=+) ![#ff8c00](https://placehold.it/15/ff8c00/000000?text=+))
 
 ### filament:
- * fans speed for top infill
+ * fan speed for top infill
  * max speed for wipe tower
  * auto-sized wipe tower based on filament pigment.
  * skinnydip routine from Erik Bjorgan (domesticatedviking)
@@ -58,5 +58,5 @@ note: most are new setting you can activate/deactivate
  * option for "no lift for top solid infill"
  * "fan delay" to start the part cooling fan a bit earlier to take into account the time it needs to start.
 
-### fix:
- * too bored to list them all.
+### fix / too little changes:
+ * too bored to list them all. Things like "this select box is a bit bigger" "this setting now can be entered with a %", etc...
