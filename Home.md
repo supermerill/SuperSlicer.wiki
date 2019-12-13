@@ -28,6 +28,7 @@ note: most are new setting you can activate/deactivate
 
 ### support:
  * can transform the first layer of the raft to a solid layer (support are printed over a 1-layer raft)
+ * now supports doesn't push the brim away.
  * split the z gap:
 * * now you can select the z-gap mode: soluble filament (no z-distance), calculate from the filament, calculate based on the layer position.
 *  * bottom z-gap (part => support)
