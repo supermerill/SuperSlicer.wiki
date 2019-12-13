@@ -4,7 +4,7 @@ This slic3r fork is made on top of slic3rPE, but it has nothing to do with prusa
 
 note: most are new setting you can activate/deactivate
 
-## Changelog (last update 2019-11-04):
+## Changelog (last update 2019-12-13):
 ### infill:
  * ~gyroid infill~ (now merged inside ![#e6e600](https://placehold.it/15/e6e600/000000?text=+)slic3r and ![#ff8c00](https://placehold.it/15/ff8c00/000000?text=+)slic3rPE) (now with Yuri D'Elia additions)
  * better connected lines for gyroid infill (& 3D honeycomb)
