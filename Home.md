@@ -23,6 +23,7 @@ note: most are new setting you can activate/deactivate
  * only one perimeter on top area
  * loop the perimeters to create one big loop.
  * new option for seam ( 'nearest', moved the old 'nearest' to 'hidden')
+ * with 'external perimeter first', new option '[vase mode](https://imgur.com/gallery/C2fBQML)' to hide the seam
  * [better thin walls (with an option for the 'min size' threshold)](https://github.com/supermerill/Slic3r/wiki/thin-wall-improvement)
 
 ### support:
