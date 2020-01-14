@@ -59,7 +59,7 @@ note: most are new settings you can activate/deactivate
  * "fan delay" to start the part cooling fan a bit earlier to take into account the time it needs to start.
 
 ### ui:
- * [customizable setting windows](https://github.com/supermerill/Slic3r/tree/master/resources/ui_layout)
+ * [customisable setting windows](https://github.com/supermerill/Slic3r/tree/master/resources/ui_layout)
 
 ### fix / too small changes:
  * too bored to list them all. Things like "this select box is a bit bigger" "this setting now can be entered with a %", etc...
