@@ -25,6 +25,7 @@ note: most are new settings you can activate/deactivate
  * new option for seam ( 'nearest', moved the old 'nearest' to 'hidden')
  * with 'external perimeter first', new option '[vase mode](https://imgur.com/gallery/C2fBQML)' to hide the seam
  * [better thin walls (with an option for the 'min size' threshold)](https://github.com/supermerill/Slic3r/wiki/thin-wall-improvement)
+ * better gap fill (same than thin walls) and option to not extrude it if it's too small.
 
 ### support:
  * can transform the first layer of the raft to a solid layer (support are printed over a 1-layer raft)
