@@ -1,10 +1,10 @@
 Hello
 
-This slic3r fork is made on top of slic3rPE, but it has nothing to do with prusa, it's a personal fork for my use. Don't blame them if something don't work, it's my fault. It contains all features of slic3rPE and add some new options and bugfixes. These may be merged back into slic3rPE (and/or main slic3r) in the future, if they wanted it and have the time to do so.
+This PrusaSlicer/slic3r fork should be up do to date with the latest release of PrusaSlicer, but it has nothing to do with Prusa Research, it's a personal fork for my use. Don't blame them if something don't work, it's my fault. It add some options and bugfixes. These may be merged back into PrusaSlicer (and/or main slic3r) in the future, if they wanted it and have the time to do so, but for some they need major changes in the software.
 
 note: most are new settings you can activate/deactivate
 
-## Changelog (last update 2019-12-13):
+## Changelog (last update 2020-05-28):
 ### infill:
  * ~gyroid infill~ (now merged inside ![#e6e600](https://placehold.it/15/e6e600/000000?text=+)slic3r and ![#ff8c00](https://placehold.it/15/ff8c00/000000?text=+)slic3rPE) (now with Yuri D'Elia additions)
  * better connected lines for gyroid infill (& 3D honeycomb)
@@ -24,6 +24,7 @@ note: most are new settings you can activate/deactivate
  * loop the perimeters to create one big loop.
  * new option for seam ( 'nearest', moved the old 'nearest' to 'hidden')
  * with 'external perimeter first', new option '[vase mode](https://imgur.com/gallery/C2fBQML)' to hide the seam
+ * can 'external perimeter first' for only holes or/and the outside.
  * [better thin walls (with an option for the 'min size' threshold)](https://github.com/supermerill/Slic3r/wiki/thin-wall-improvement)
  * better gap fill (same than thin walls) and option to not extrude it if it's too small.
 
@@ -33,12 +34,15 @@ note: most are new settings you can activate/deactivate
 * * now you can select the z-gap mode: soluble filament (no z-distance), calculate from the filament, calculate based on the layer position.
 *  * bottom z-gap (part => support)
 *  * top z-gap (support => part)
+ * add a (experimental) 3D interface pattern.
 
 ### skirt & brim:
  * brim ears (print brim-ears around corners) ![#e6e600](https://placehold.it/15/e6e600/000000?text=+)
  * interior brim ![#e6e600](https://placehold.it/15/e6e600/000000?text=+)
  * brim on parts/islands inside a "hole"
- * brim & skirt are printed per object instance if "complete individual object"
+ * brim & skirt are printed per object instance if "complete individual object" (can be deactivated for skirts)
+ * brim offset
+ * brim settings per object
  * now supports doesn't push the brim away.
 
 ### advanced & others:
@@ -58,9 +62,13 @@ note: most are new settings you can activate/deactivate
 ### hardware/printer:
  * option for "no lift for top solid infill"
  * "fan delay" to start the part cooling fan a bit earlier to take into account the time it needs to start.
+ * machine limits available for every firmware, with 'time estimation compensation' for better estimation
 
 ### ui:
+ * calibration test prints, generated specifically for the current profile.
  * [customisable setting windows](https://github.com/supermerill/Slic3r/tree/master/resources/ui_layout)
+ * show the consumption for each filament if using 'color print'.
+ * separate settings & color for thin walls
 
 ### fix / too small changes:
  * too bored to list them all. Things like "this select box is a bit bigger" "this setting now can be entered with a %", etc...
