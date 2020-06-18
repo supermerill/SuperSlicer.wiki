@@ -1,0 +1,8 @@
+## SuperSlicer licence:
+OGPLv3
+
+## Police for the social preview image:
+The FontStruction “LDR#3”
+(http://fontstruct.fontshop.com/fontstructions/show/342818) by “Neoqueto” is
+licensed under a Creative Commons Attribution Share Alike license
+(http://creativecommons.org/licenses/by-sa/3.0/).
