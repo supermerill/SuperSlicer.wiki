@@ -29,3 +29,7 @@ Some help has been included in the little window.
 First, you have auto-completion, automatically or by typing ctrl+space.  
 Second, you have a little help windows to tell you the possible parameters you can enter in the function (if any). All parameters can be used with the form x=12, but it's not mandatory if there are no '=' in the help window: cube(size) means that you can call it like cube(10) or cube(size=10) ; cylinder(d=,h=) means that the only way is to use cylinder(d=2,h=3).
 The script window tries to correct errors, like when you forgot a ','. It's very work-in-progress, as ideally, it has to really understand the written tree to tell you where there is an error, but it's not done yet. If you have somethgin that really bother you, don't hesitate to open an issue.
+
+### Label
+All functions can take a "name" parameters. It's useful for the root union/cut, so you can name your object.  
+example: `cut("my object")( cube(10), cylinder(1,10) )`
