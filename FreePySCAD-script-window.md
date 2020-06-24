@@ -26,7 +26,7 @@ redraw(
 ```
 
 ### Label
-All functions can take a "name" parameters. It's useful for the root union/cut, so you can name your object.  
+All functions can take a "name" parameter. It's useful for the root union/cut, so you can name your object.  
 example: `cut("my object")( cube(10), cylinder(1,10) )`
 
 ## The script window
