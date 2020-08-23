@@ -74,3 +74,9 @@ In the bottom bar, you may want to select "insert" instead of replace if you're 
 You can export their stl with the contextual menu.
 
 Note that you need to activate supports to print these pins here, but sometimes you don't have to if you can let the object on the  z-axis.
+
+## notes
+
+[wiki page for the script syntax](https://github.com/supermerill/SuperSlicer/wiki/FreePySCAD-script-window)
+
+sword model by Yourmom23333
