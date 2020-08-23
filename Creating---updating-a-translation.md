@@ -6,6 +6,7 @@
 * copy SuperSlicer/resources/localization/pomergeur.jar
 * copy SuperSlicer/resources/localization/settings.ini
 * copy the .po files from the language directory you want to work with ('fr' here for the exemple)
+  * if you don't have the .po corresponding to the current .mo, you can convert the .mo to a .po (via a webapp for example)
 
 ## compile a up-to-date .pot
 
