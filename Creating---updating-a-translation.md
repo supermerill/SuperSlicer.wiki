@@ -33,7 +33,7 @@ output = C:/mytrad/SuperSlicer_final.po
 ## launch the tool with this command (in your working directory): 
 `java -jar pomergeur.jar`
 
-## create the traduction
+## create the translation
 
 Open the TODO.po and create the missing translations.
 
