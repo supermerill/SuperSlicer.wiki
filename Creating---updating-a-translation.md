@@ -68,11 +68,11 @@ Then go back to the step where you launch the tool.
 ## submit your translation (need basic git knowledge, there is many many tutorial on internet)
 
 * fork the repo on github (if not already done)
-* git clone your github repository (if not already done)
+* `git clone your github repositor`y (if not already done)
 * add/replace the resources/localization/LANG/SuperSlicer_LANG.po (from the _final one)
-* git add resources/localization/LANG/SuperSlicer_LANG.po
-* git commit
-* git push
+* `git add resources/localization/LANG/SuperSlicer_LANG.po`
+* `git commit`
+* `git push`
 * clic on "pull request" on github
 
 
