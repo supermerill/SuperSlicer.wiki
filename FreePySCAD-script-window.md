@@ -14,13 +14,13 @@ Each object at root level will create an object in the platter.
 All available functions are documented [here](https://github.com/supermerill/FreePySCAD)
 ## how to write python code
 As it's a python script, you can also write plain python function, object and loops.  
-But to be able to do that, you have to say what portion of the code is the object collection and what is the python code. This is done with the redraw() function.  
+But to be able to do that, you have to say what portion of the code is the object collection and what is the python code. This is done with the scene().redraw() function.function.  
 Example:  
 ```
 uni = union("lines")
 for pos in range(0,4) :
-    uni.add( cube(1,10,1).move(x=pos) )
-redraw(
+    uni.add( cube(1,10,1).move(x=2*pos) )
+scene().redraw(
   uni
 )
 ```
@@ -38,7 +38,7 @@ Second, you have a little help windows to tell you the possible parameters you c
 
 The script window tries to correct errors, like when you forgot a ','. It's very work-in-progress, as ideally, it has to really understand the written tree to tell you where there is an error, but it's not done yet. If you have something that really bother you, don't hesitate to open an issue.
 
-### shortcut
+### shortcuts
 * crtl + space : Autocompletion
 * ctrl + escape : exit
 * ctrl + s : Quicksave (if already saved/loaded)
