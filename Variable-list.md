@@ -5,6 +5,7 @@ bed_custom_texture
 bed_custom_model
 thumbnails
 thumbnails_color
+thumbnails_color_int
 thumbnails_custom_color
 thumbnails_with_bed
 thumbnails_with_support
@@ -94,6 +95,7 @@ extruder
 extruder_clearance_height
 extruder_clearance_radius
 extruder_colour
+extruder_colour_int
 extruder_offset
 extruder_temperature_offset
 extruder_fan_offset
@@ -104,6 +106,7 @@ extrusion_width
 fan_always_on
 fan_below_layer_time
 filament_colour
+filament_colour_int
 filament_notes
 filament_max_speed
 filament_max_volumetric_speed
