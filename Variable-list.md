@@ -486,3 +486,37 @@ datadir
 loglevel
 sw_renderer
 ```
+special macro variables:
+```
+bounding_box (array of 3 float)
+current_extruder
+current_object_idx
+yer
+month
+day
+hour
+minute
+second
+timestamp
+filament_preset
+first_layer_print_convex_hull
+first_layer_print_max
+first_layer_print_min
+first_layer_print_size
+has_single_extruder_multi_material_priming
+has_wipe_tower
+initial_extruder
+initial_tool
+input_filename
+input_filename_base
+physical_printer_preset
+print_bed_max
+print_bed_min
+print_bed_size
+print_preset
+printer_preset
+scale
+total_layer_count
+total_toolchanges
+version
+```
