@@ -2,7 +2,7 @@
 absolute_correction
 align_xy
 allow_empty_layers
-area_fill
+area_fill (sla)
 autosave
 avoid_crossing_not_first_layer
 avoid_crossing_perimeters
@@ -12,9 +12,9 @@ bed_shape[4]
 bed_temperature[extruders]
 before_layer_gcode
 between_objects_gcode
-bottle_cost
-bottle_volume
-bottle_weight
+bottle_cost (sla)
+bottle_volume (sla)
+bottle_weight (sla)
 bottom_fill_pattern
 bottom_solid_layers
 bottom_solid_min_thickness
@@ -63,24 +63,24 @@ datadir
 default_acceleration
 default_filament_profile
 default_print_profile
-default_sla_material_profile
-default_sla_print_profile
+default_sla_material_profile (sla)
+default_sla_print_profile (sla)
 deretract_speed[extruders]
 disable_fan_first_layers[extruders]
-display_height
-display_mirror_x
-display_mirror_y
-display_orientation
-display_pixels_x
-display_pixels_y
-display_width
+display_height (sla)
+display_mirror_x (sla)
+display_mirror_y (sla)
+display_orientation (sla)
+display_pixels_x (sla)
+display_pixels_y (sla)
+display_width (sla)
 dont_arrange
 dont_support_bridges
 draft_shield
 duplicate
 duplicate_distance
 duplicate_grid
-elephant_foot_min_width
+elephant_foot_min_width (sla)
 end_filament_gcode[extruders]
 end_gcode
 enforce_full_fill_volume
@@ -93,7 +93,7 @@ export_obj
 export_sla
 export_stl
 export_svg
-exposure_time
+exposure_time (sla)
 external_infill_margin
 external_perimeter_cut_corners
 external_perimeter_extrusion_width
@@ -119,13 +119,13 @@ extruder_temperature_offset[extruders]
 extrusion_axis
 extrusion_multiplier[extruders]
 extrusion_width
-faded_layers
+faded_layers (sla)
 fan_always_on[extruders]
 fan_below_layer_time[extruders]
 fan_kickstart
 fan_speedup_overhangs
 fan_speedup_time
-fast_tilt_time
+fast_tilt_time (sla)
 feature_gcode
 filament_colour_int[extruders]
 filament_colour[extruders]
@@ -182,7 +182,7 @@ first_layer_size_compensation
 first_layer_speed
 first_layer_temperature[extruders]
 full_fan_speed_layer[extruders]
-gamma_correction
+gamma_correction (sla)
 gap_fill
 gap_fill_min_area
 gap_fill_overlap
@@ -198,10 +198,10 @@ high_current_on_filament_swap
 hole_size_compensation
 hole_size_threshold
 hole_to_polyhole
-hollowing_closing_distance
-hollowing_enable
-hollowing_min_thickness
-hollowing_quality
+hollowing_closing_distance (sla)
+hollowing_enable (sla)
+hollowing_min_thickness (sla)
+hollowing_quality (sla)
 host_type
 ignore_nonexistent_config
 infill_acceleration
@@ -218,8 +218,8 @@ infill_speed
 info
 inherits
 inherits_cummulative
-initial_exposure_time
-initial_layer_height
+initial_exposure_time (sla)
+initial_layer_height (sla)
 interface_shells
 ironing
 ironing_flowrate
@@ -248,14 +248,14 @@ machine_max_jerk_z[2]
 machine_max_jerk_e[2]
 machine_min_extruding_rate[2]
 machine_min_travel_rate[2]
-material_correction[]
-material_density
-material_notes
-material_type
-material_vendor
-max_exposure_time
+material_correction[2] (sla)
+material_density (sla)
+material_notes (sla)
+material_type (sla)
+material_vendor (sla)
+max_exposure_time (sla)
 max_fan_speed[extruders]
-max_initial_exposure_time
+max_initial_exposure_time (sla)
 max_layer_height[extruders]
 max_print_height
 max_print_speed
@@ -273,9 +273,9 @@ milling_speed
 milling_toolchange_end_gcode[mills]
 milling_toolchange_start_gcode[mills]
 milling_z_lift[mills]
-min_exposure_time
+min_exposure_time (sla)
 min_fan_speed[extruders]
-min_initial_exposure_time
+min_initial_exposure_time (sla)
 min_layer_height[extruders]
 min_length
 min_print_speed[extruders]
@@ -290,24 +290,25 @@ only_retract_when_crossing_perimeters
 ooze_prevention
 output
 output_filename_format
+output_format (sla)
 over_bridge_flow_ratio
 overhangs_reverse
 overhangs_reverse_threshold
 overhangs_speed
 overhangs_width
 overhangs_width_speed
-pad_around_object
-pad_around_object_everywhere
-pad_brim_size
-pad_enable
-pad_max_merge_distance
-pad_object_connector_penetration
-pad_object_connector_stride
-pad_object_connector_width
-pad_object_gap
-pad_wall_height
-pad_wall_slope
-pad_wall_thickness
+pad_around_object (sla)
+pad_around_object_everywhere (sla)
+pad_brim_size (sla)
+pad_enable (sla)
+pad_max_merge_distance (sla)
+pad_object_connector_penetration (sla)
+pad_object_connector_stride (sla)
+pad_object_connector_width (sla)
+pad_object_gap (sla)
+pad_wall_height (sla)
+pad_wall_slope (sla)
+pad_wall_thickness (sla)
 parking_pos_retraction
 pause_print_gcode
 perimeter_acceleration
@@ -343,7 +344,7 @@ printhost_password
 printhost_port
 printhost_user
 raft_layers
-relative_correction[]
+relative_correction[2] (sla)
 remaining_times
 repair
 resolution
@@ -379,11 +380,11 @@ skirt_distance
 skirt_extrusion_width
 skirt_height
 skirts
-sla_material_settings_id
-sla_print_settings_id
+sla_material_settings_id (sla)
+sla_print_settings_id (sla)
 slice
 slice_closing_radius
-slow_tilt_time
+slow_tilt_time (sla)
 slowdown_below_layer_time[extruders]
 small_perimeter_max_length
 small_perimeter_min_length
@@ -401,14 +402,14 @@ split
 standby_temperature_delta
 start_filament_gcode[extruders]
 start_gcode
-support_base_diameter
-support_base_height
-support_base_safety_distance
-support_buildplate_only
-support_critical_angle
-support_head_front_diameter
-support_head_penetration
-support_head_width
+support_base_diameter (sla)
+support_base_height (sla)
+support_base_safety_distance (sla)
+support_buildplate_only (sla)
+support_critical_angle (sla)
+support_head_front_diameter (sla)
+support_head_penetration (sla)
+support_head_width (sla)
 support_material
 support_material_angle
 support_material_auto
@@ -433,17 +434,17 @@ support_material_synchronize_layers
 support_material_threshold
 support_material_with_sheath
 support_material_xy_spacing
-support_max_bridge_length
-support_max_bridges_on_pillar
-support_max_pillar_link_distance
-support_object_elevation
-support_pillar_connection_mode
-support_pillar_diameter
-support_pillar_widening_factor
-support_points_density_relative
-support_points_minimal_distance
-support_small_pillar_diameter_percent
-supports_enable
+support_max_bridge_length (sla)
+support_max_bridges_on_pillar (sla)
+support_max_pillar_link_distance (sla)
+support_object_elevation (sla)
+support_pillar_connection_mode (sla)
+support_pillar_diameter (sla)
+support_pillar_widening_factor (sla)
+support_points_density_relative (sla)
+support_points_minimal_distance (sla)
+support_small_pillar_diameter_percent (sla)
+supports_enable (sla)
 sw_renderer
 temperature[extruders]
 template_custom_gcode
