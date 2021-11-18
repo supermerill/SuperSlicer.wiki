@@ -530,7 +530,7 @@ print_bed_size[2]
 print_preset
 printer_preset
 scale
-total_layer_count (only if wipe tower)
-total_toolchanges
+total_layer_count
+total_toolchanges (only if wipe tower)
 version
 ```
