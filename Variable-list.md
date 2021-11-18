@@ -504,6 +504,7 @@ special macro variables:
 bounding_box[4] (minx, miny, maxx, maxy)
 current_extruder
 current_object_idx
+current_position[2] (x,y)
 yer
 month
 day
@@ -529,7 +530,7 @@ print_bed_size[2]
 print_preset
 printer_preset
 scale
-total_layer_count
+total_layer_count (only if wipe tower)
 total_toolchanges
 version
 ```
