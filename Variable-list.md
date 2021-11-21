@@ -85,7 +85,6 @@ end_filament_gcode[extruders]
 end_gcode
 enforce_full_fill_volume
 ensure_vertical_shell_thickness
-exact_last_layer_height
 export_3mf
 export_amf
 export_gcode
