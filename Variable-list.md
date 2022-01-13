@@ -500,7 +500,7 @@ z_step
 ```
 special macro variables:
 ```
-bounding_box[4] (minx, miny, maxx, maxy)
+bounding_box[6](minx, miny, minz, maxx, maxy, maxz) ( before 2.4, it's [4] (minx, miny, maxx, maxy) )
 current_extruder
 current_object_idx
 current_position[2] (x,y)
