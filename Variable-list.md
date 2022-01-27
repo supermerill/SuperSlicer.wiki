@@ -533,3 +533,19 @@ total_layer_count
 total_toolchanges (only if wipe tower)
 version
 ```
+special macro functions:
+```
+not(bool)->bool
+min(e1,e2)->int
+min(double1,double2)->double
+max(e1,e2)->int
+max(double1,double2)->double
+random(min,max)->double
+int(double)->int
+exists(custom_var_name)->bool (test if the custom var exist)
+default(custom_var_name, bool)->bool (test if the custom var exist, and set it to this default boolean value if not)
+default(custom_var_name, int)->bool (test if the custom var exist, and set it to this default int value if not)
+default(custom_var_name, double)->bool (test if the custom var exist, and set it to this default double value if not)
+default(custom_var_name, string)->bool (test if the custom var exist, and set it to this default string value if not)
+ignore_legacy(bool) (will deactivate/activate [var_name] syntax)
+```
