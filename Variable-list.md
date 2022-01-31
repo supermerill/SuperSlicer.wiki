@@ -512,7 +512,6 @@ minute
 second
 timestamp
 filament_preset
-first_layer_print_convex_hull[points]
 first_layer_print_max[2]
 first_layer_print_min[2]
 first_layer_print_size
