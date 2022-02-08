@@ -532,6 +532,7 @@ total_layer_count
 total_toolchanges (only if wipe tower)
 version
 ```
+[prusa macro doc](https://help.prusa3d.com/en/article/macros_1775)
 special macro functions:
 ```
 not(bool)->bool
