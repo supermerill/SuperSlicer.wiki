@@ -501,7 +501,7 @@ z_step
 special macro variables:
 ```
 bounding_box[6](minx, miny, minz, maxx, maxy, maxz) ( before 2.4, it's [4] (minx, miny, maxx, maxy) )
-current_extruder
+current_extruder (also filament_extruder_id in 2.7 and after)
 current_object_idx
 current_position[3] (x,y,z) (position of the nozzle)
 current_object_position[2] (x,y) (position of the current object in the plater, since 2.5.59.3)
