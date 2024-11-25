@@ -503,8 +503,8 @@ special macro variables:
 bounding_box[6](minx, miny, minz, maxx, maxy, maxz) ( before 2.4, it's [4] (minx, miny, maxx, maxy) )
 current_extruder (also filament_extruder_id in 2.7 and after)
 current_object_idx
-current_position[3] (x,y,z) (position of the nozzle)
 current_object_position[2] (x,y) (position of the current object in the plater, since 2.5.59.3)
+current_position[3] (x,y,z) (position of the nozzle, with the z offset)
 year
 month
 day
@@ -522,6 +522,10 @@ initial_extruder
 initial_tool
 input_filename
 input_filename_base
+layer_current_height (height of the current layer, 0 if before the first layer, since 2.7)
+layer_num (idx of the layer, start at 0, -1 if before the first layer)
+layer_z (current layer z printing position, without the z offset, 0 if before the first layer)
+max_layer_z (maximum z reached on this layer, without the z offset, since 2.7)
 physical_printer_preset
 print_bed_max[2]
 print_bed_min[2]
@@ -532,6 +536,7 @@ scale
 total_layer_count
 total_toolchanges (only if wipe tower)
 version
+zhop (current lift, to have the printing z you need to `current_position[2] - zhop`
 ```
 [prusa macro doc](https://help.prusa3d.com/en/article/macros_1775)    
 special macro functions:
