@@ -7,6 +7,5 @@ Privacy policy:
  * The only path for sending information to another network system is when you 'Launch a print', it sends information to a physical printer as configured by the user.
 
 Build process:
- * The release is built in the github action.
- * It is then downloaded locally to be signed.
- * The signed bundle is then uploaded to the release page and published.
+ * The release is built and signed directly in the github action.
+ * The signed bundle is then downloaded for verification and testing before being uploaded to the release page and published.
